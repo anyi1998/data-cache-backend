@@ -1,6 +1,182 @@
 {
-  "generated_at": "2026-12-08 11:43:04",
+  "generated_at": "2026-12-08 16:31:05",
   "data_source": "akshare_eastmoney",
-  "count": 0,
-  "analyses": {}
+  "count": 5,
+  "analyses": {
+    "159740": {
+      "symbol": "159740",
+      "name": "159740",
+      "date": "2026-12-08",
+      "price": 0.436,
+      "today_pct": null,
+      "updated_at": "2026-12-08 16:30:01",
+      "realtime": null,
+      "macd": {
+        "dif": -0.0146,
+        "dea": -0.0159,
+        "macd": 0.0027,
+        "signal": "多头"
+      },
+      "rsi": {
+        "rsi": 41.18,
+        "status": "中性"
+      },
+      "bollinger": {
+        "upper": 0.489,
+        "middle": 0.445,
+        "lower": 0.402,
+        "position": "中轨附近"
+      },
+      "ma_trend": {
+        "ma5": 0.432,
+        "ma20": 0.445,
+        "ma60": 0.489,
+        "trend": "震荡",
+        "above_ma60": false
+      },
+      "last_close": 0.436,
+      "pct_20d": -12.27,
+      "pct_60d": -21.3
+    },
+    "159747": {
+      "symbol": "159747",
+      "name": "159747",
+      "date": "2026-12-08",
+      "price": 0.909,
+      "today_pct": null,
+      "updated_at": "2026-12-08 16:30:10",
+      "realtime": null,
+      "macd": {
+        "dif": -0.0293,
+        "dea": -0.0328,
+        "macd": 0.007,
+        "signal": "多头"
+      },
+      "rsi": {
+        "rsi": 43.37,
+        "status": "中性"
+      },
+      "bollinger": {
+        "upper": 1.012,
+        "middle": 0.922,
+        "lower": 0.833,
+        "position": "中轨附近"
+      },
+      "ma_trend": {
+        "ma5": 0.898,
+        "ma20": 0.922,
+        "ma60": 1.013,
+        "trend": "震荡",
+        "above_ma60": false
+      },
+      "last_close": 0.909,
+      "pct_20d": -11.58,
+      "pct_60d": -19.98
+    },
+    "159891": {
+      "symbol": "159891",
+      "name": "159891",
+      "date": "2026-12-08",
+      "price": 0.371,
+      "today_pct": null,
+      "updated_at": "2026-12-08 16:30:21",
+      "realtime": null,
+      "macd": {
+        "dif": -0.0035,
+        "dea": -0.0041,
+        "macd": 0.0013,
+        "signal": "多头"
+      },
+      "rsi": {
+        "rsi": 47.95,
+        "status": "中性"
+      },
+      "bollinger": {
+        "upper": 0.388,
+        "middle": 0.369,
+        "lower": 0.35,
+        "position": "中轨附近"
+      },
+      "ma_trend": {
+        "ma5": 0.366,
+        "ma20": 0.369,
+        "ma60": 0.375,
+        "trend": "震荡",
+        "above_ma60": false
+      },
+      "last_close": 0.371,
+      "pct_20d": -4.13,
+      "pct_60d": -3.89
+    },
+    "159825": {
+      "symbol": "159825",
+      "name": "159825",
+      "date": "2026-12-08",
+      "price": 0.723,
+      "today_pct": null,
+      "updated_at": "2026-12-08 16:30:32",
+      "realtime": null,
+      "macd": {
+        "dif": -0.0026,
+        "dea": -0.0035,
+        "macd": 0.0017,
+        "signal": "金叉"
+      },
+      "rsi": {
+        "rsi": 51.85,
+        "status": "中性"
+      },
+      "bollinger": {
+        "upper": 0.734,
+        "middle": 0.712,
+        "lower": 0.69,
+        "position": "上轨附近"
+      },
+      "ma_trend": {
+        "ma5": 0.707,
+        "ma20": 0.712,
+        "ma60": 0.719,
+        "trend": "震荡",
+        "above_ma60": true
+      },
+      "last_close": 0.723,
+      "pct_20d": 0.28,
+      "pct_60d": -8.25
+    },
+    "159985": {
+      "symbol": "159985",
+      "name": "159985",
+      "date": "2026-12-08",
+      "price": 2.248,
+      "today_pct": null,
+      "updated_at": "2026-12-08 16:30:45",
+      "realtime": null,
+      "macd": {
+        "dif": 0.0186,
+        "dea": 0.0062,
+        "macd": 0.0248,
+        "signal": "多头"
+      },
+      "rsi": {
+        "rsi": 63.2,
+        "status": "中性"
+      },
+      "bollinger": {
+        "upper": 2.306,
+        "middle": 2.182,
+        "lower": 2.059,
+        "position": "中轨附近"
+      },
+      "ma_trend": {
+        "ma5": 2.247,
+        "ma20": 2.182,
+        "ma60": 2.224,
+        "trend": "震荡",
+        "above_ma60": true
+      },
+      "last_close": 2.248,
+      "pct_20d": 2.88,
+      "pct_60d": -8.28
+    }
+  }
 }

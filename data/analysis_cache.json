@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-21 12:50:50",
+  "generated_at": "2026-12-22 07:22:35",
   "data_source": "akshare_eastmoney",
-  "count": 0,
-  "analyses": {}
+  "count": 1,
+  "analyses": {
+    "159839": {
+      "symbol": "159839",
+      "name": "159839",
+      "date": "2026-12-22",
+      "price": 0.33,
+      "today_pct": null,
+      "updated_at": "2026-12-22 07:22:34",
+      "realtime": null,
+      "macd": {
+        "dif": -0.0016,
+        "dea": -0.0026,
+        "macd": 0.002,
+        "signal": "多头"
+      },
+      "rsi": {
+        "rsi": 50.0,
+        "status": "中性"
+      },
+      "bollinger": {
+        "upper": 0.339,
+        "middle": 0.328,
+        "lower": 0.318,
+        "position": "中轨附近"
+      },
+      "ma_trend": {
+        "ma5": 0.33,
+        "ma20": 0.328,
+        "ma60": 0.341,
+        "trend": "震荡",
+        "above_ma60": false
+      },
+      "last_close": 0.33,
+      "pct_20d": 4.43,
+      "pct_60d": -12.23
+    }
+  }
 }

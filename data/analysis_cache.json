@@ -1,6 +1,707 @@
 {
-  "generated_at": "2026-12-29 13:27:17",
+  "generated_at": "2026-12-30 07:44:07",
   "data_source": "akshare_eastmoney",
-  "count": 0,
-  "analyses": {}
+  "count": 20,
+  "analyses": {
+    "159890": {
+      "symbol": "159890",
+      "name": "159890",
+      "date": "2026-12-30",
+      "price": 1.436,
+      "today_pct": null,
+      "updated_at": "2026-12-30 07:41:35",
+      "realtime": null,
+      "macd": {
+        "dif": -0.003,
+        "dea": -0.0006,
+        "macd": -0.0047,
+        "signal": "空头"
+      },
+      "rsi": {
+        "rsi": 42.3,
+        "status": "中性"
+      },
+      "bollinger": {
+        "upper": 1.512,
+        "middle": 1.453,
+        "lower": 1.394,
+        "position": "中轨附近"
+      },
+      "ma_trend": {
+        "ma5": 1.426,
+        "ma20": 1.453,
+        "ma60": 1.448,
+        "trend": "震荡",
+        "above_ma60": false
+      },
+      "last_close": 1.436,
+      "pct_20d": -4.58,
+      "pct_60d": -7.95
+    },
+    "159851": {
+      "symbol": "159851",
+      "name": "159851",
+      "date": "2026-12-30",
+      "price": 0.581,
+      "today_pct": null,
+      "updated_at": "2026-12-30 07:41:41",
+      "realtime": null,
+      "macd": {
+        "dif": 0.0068,
+        "dea": 0.0061,
+        "macd": 0.0015,
+        "signal": "多头"
+      },
+      "rsi": {
+        "rsi": 47.4,
+        "status": "中性"
+      },
+      "bollinger": {
+        "upper": 0.597,
+        "middle": 0.577,
+        "lower": 0.556,
+        "position": "中轨附近"
+      },
+      "ma_trend": {
+        "ma5": 0.583,
+        "ma20": 0.577,
+        "ma60": 0.564,
+        "trend": "震荡",
+        "above_ma60": true
+      },
+      "last_close": 0.581,
+      "pct_20d": -0.51,
+      "pct_60d": 2.83
+    },
+    "159738": {
+      "symbol": "159738",
+      "name": "159738",
+      "date": "2026-12-30",
+      "price": 1.547,
+      "today_pct": null,
+      "updated_at": "2026-12-30 07:41:49",
+      "realtime": null,
+      "macd": {
+        "dif": -0.0208,
+        "dea": -0.0164,
+        "macd": -0.0088,
+        "signal": "空头"
+      },
+      "rsi": {
+        "rsi": 34.38,
+        "status": "中性"
+      },
+      "bollinger": {
+        "upper": 1.675,
+        "middle": 1.597,
+        "lower": 1.518,
+        "position": "下轨附近"
+      },
+      "ma_trend": {
+        "ma5": 1.547,
+        "ma20": 1.597,
+        "ma60": 1.64,
+        "trend": "震荡",
+        "above_ma60": false
+      },
+      "last_close": 1.547,
+      "pct_20d": -6.75,
+      "pct_60d": -16.02
+    },
+    "159811": {
+      "symbol": "159811",
+      "name": "159811",
+      "date": "2026-12-30",
+      "price": 1.755,
+      "today_pct": null,
+      "updated_at": "2026-12-30 07:41:57",
+      "realtime": null,
+      "macd": {
+        "dif": -0.0711,
+        "dea": -0.0596,
+        "macd": -0.023,
+        "signal": "空头"
+      },
+      "rsi": {
+        "rsi": 30.54,
+        "status": "中性"
+      },
+      "bollinger": {
+        "upper": 2.092,
+        "middle": 1.895,
+        "lower": 1.697,
+        "position": "中轨附近"
+      },
+      "ma_trend": {
+        "ma5": 1.764,
+        "ma20": 1.895,
+        "ma60": 2.061,
+        "trend": "弱势",
+        "above_ma60": false
+      },
+      "last_close": 1.755,
+      "pct_20d": -16.59,
+      "pct_60d": -35.0
+    },
+    "159852": {
+      "symbol": "159852",
+      "name": "159852",
+      "date": "2026-12-30",
+      "price": 0.62,
+      "today_pct": null,
+      "updated_at": "2026-12-30 07:42:03",
+      "realtime": null,
+      "macd": {
+        "dif": 0.0011,
+        "dea": 0.0016,
+        "macd": -0.0009,
+        "signal": "空头"
+      },
+      "rsi": {
+        "rsi": 43.92,
+        "status": "中性"
+      },
+      "bollinger": {
+        "upper": 0.65,
+        "middle": 0.624,
+        "lower": 0.599,
+        "position": "中轨附近"
+      },
+      "ma_trend": {
+        "ma5": 0.62,
+        "ma20": 0.624,
+        "ma60": 0.618,
+        "trend": "震荡",
+        "above_ma60": true
+      },
+      "last_close": 0.62,
+      "pct_20d": -3.88,
+      "pct_60d": -0.16
+    },
+    "159967": {
+      "symbol": "159967",
+      "name": "159967",
+      "date": "2026-12-30",
+      "price": 0.423,
+      "today_pct": null,
+      "updated_at": "2026-12-30 07:42:09",
+      "realtime": null,
+      "macd": {
+        "dif": -0.0194,
+        "dea": -0.0171,
+        "macd": -0.0046,
+        "signal": "空头"
+      },
+      "rsi": {
+        "rsi": 28.32,
+        "status": "超卖"
+      },
+      "bollinger": {
+        "upper": 0.505,
+        "middle": 0.458,
+        "lower": 0.41,
+        "position": "中轨附近"
+      },
+      "ma_trend": {
+        "ma5": 0.425,
+        "ma20": 0.458,
+        "ma60": 0.506,
+        "trend": "弱势",
+        "above_ma60": false
+      },
+      "last_close": 0.423,
+      "pct_20d": -16.73,
+      "pct_60d": -38.96
+    },
+    "159909": {
+      "symbol": "159909",
+      "name": "159909",
+      "date": "2026-12-30",
+      "price": 0.846,
+      "today_pct": null,
+      "updated_at": "2026-12-30 07:42:16",
+      "realtime": null,
+      "macd": {
+        "dif": -0.0284,
+        "dea": -0.0221,
+        "macd": -0.0126,
+        "signal": "空头"
+      },
+      "rsi": {
+        "rsi": 27.09,
+        "status": "超卖"
+      },
+      "bollinger": {
+        "upper": 0.988,
+        "middle": 0.908,
+        "lower": 0.829,
+        "position": "中轨附近"
+      },
+      "ma_trend": {
+        "ma5": 0.852,
+        "ma20": 0.908,
+        "ma60": 0.964,
+        "trend": "弱势",
+        "above_ma60": false
+      },
+      "last_close": 0.846,
+      "pct_20d": -13.59,
+      "pct_60d": -28.18
+    },
+    "159976": {
+      "symbol": "159976",
+      "name": "159976",
+      "date": "2026-12-30",
+      "price": 1.112,
+      "today_pct": null,
+      "updated_at": "2026-12-30 07:42:23",
+      "realtime": null,
+      "macd": {
+        "dif": -0.0137,
+        "dea": -0.0098,
+        "macd": -0.0077,
+        "signal": "空头"
+      },
+      "rsi": {
+        "rsi": 34.25,
+        "status": "中性"
+      },
+      "bollinger": {
+        "upper": 1.185,
+        "middle": 1.143,
+        "lower": 1.101,
+        "position": "下轨附近"
+      },
+      "ma_trend": {
+        "ma5": 1.113,
+        "ma20": 1.143,
+        "ma60": 1.164,
+        "trend": "弱势",
+        "above_ma60": false
+      },
+      "last_close": 1.112,
+      "pct_20d": -4.3,
+      "pct_60d": -8.85
+    },
+    "159813": {
+      "symbol": "159813",
+      "name": "159813",
+      "date": "2026-12-30",
+      "price": 0.503,
+      "today_pct": null,
+      "updated_at": "2026-12-30 07:42:30",
+      "realtime": null,
+      "macd": {
+        "dif": -0.0151,
+        "dea": -0.0085,
+        "macd": -0.013,
+        "signal": "空头"
+      },
+      "rsi": {
+        "rsi": 15.25,
+        "status": "超卖"
+      },
+      "bollinger": {
+        "upper": 0.608,
+        "middle": 0.549,
+        "lower": 0.489,
+        "position": "中轨附近"
+      },
+      "ma_trend": {
+        "ma5": 0.507,
+        "ma20": 0.549,
+        "ma60": 0.554,
+        "trend": "弱势",
+        "above_ma60": false
+      },
+      "last_close": 0.503,
+      "pct_20d": -14.6,
+      "pct_60d": -22.14
+    },
+    "159786": {
+      "symbol": "159786",
+      "name": "159786",
+      "date": "2026-12-30",
+      "price": 0.82,
+      "today_pct": null,
+      "updated_at": "2026-12-30 07:42:38",
+      "realtime": null,
+      "macd": {
+        "dif": -0.0201,
+        "dea": -0.016,
+        "macd": -0.0081,
+        "signal": "空头"
+      },
+      "rsi": {
+        "rsi": 36.0,
+        "status": "中性"
+      },
+      "bollinger": {
+        "upper": 0.92,
+        "middle": 0.869,
+        "lower": 0.819,
+        "position": "下轨附近"
+      },
+      "ma_trend": {
+        "ma5": 0.837,
+        "ma20": 0.869,
+        "ma60": 0.914,
+        "trend": "弱势",
+        "above_ma60": false
+      },
+      "last_close": 0.82,
+      "pct_20d": -10.58,
+      "pct_60d": -20.16
+    },
+    "159726": {
+      "symbol": "159726",
+      "name": "159726",
+      "date": "2026-12-30",
+      "price": 1.399,
+      "today_pct": null,
+      "updated_at": "2026-12-30 07:42:43",
+      "realtime": null,
+      "macd": {
+        "dif": 0.0128,
+        "dea": 0.006,
+        "macd": 0.0135,
+        "signal": "多头"
+      },
+      "rsi": {
+        "rsi": 76.3,
+        "status": "超买"
+      },
+      "bollinger": {
+        "upper": 1.39,
+        "middle": 1.34,
+        "lower": 1.291,
+        "position": "上轨附近"
+      },
+      "ma_trend": {
+        "ma5": 1.373,
+        "ma20": 1.34,
+        "ma60": 1.337,
+        "trend": "强势",
+        "above_ma60": true
+      },
+      "last_close": 1.399,
+      "pct_20d": 6.63,
+      "pct_60d": 4.4
+    },
+    "159933": {
+      "symbol": "159933",
+      "name": "159933",
+      "date": "2026-12-30",
+      "price": 3.069,
+      "today_pct": null,
+      "updated_at": "2026-12-30 07:42:50",
+      "realtime": null,
+      "macd": {
+        "dif": 0.0118,
+        "dea": 0.0029,
+        "macd": 0.0177,
+        "signal": "多头"
+      },
+      "rsi": {
+        "rsi": 62.11,
+        "status": "中性"
+      },
+      "bollinger": {
+        "upper": 3.055,
+        "middle": 2.991,
+        "lower": 2.927,
+        "position": "上轨附近"
+      },
+      "ma_trend": {
+        "ma5": 3.024,
+        "ma20": 2.991,
+        "ma60": 2.974,
+        "trend": "强势",
+        "above_ma60": true
+      },
+      "last_close": 3.069,
+      "pct_20d": 2.61,
+      "pct_60d": 5.39
+    },
+    "159907": {
+      "symbol": "159907",
+      "name": "159907",
+      "date": "2026-12-30",
+      "price": 0.852,
+      "today_pct": null,
+      "updated_at": "2026-12-30 07:43:03",
+      "realtime": null,
+      "macd": {
+        "dif": -0.0088,
+        "dea": -0.0066,
+        "macd": -0.0044,
+        "signal": "空头"
+      },
+      "rsi": {
+        "rsi": 36.57,
+        "status": "中性"
+      },
+      "bollinger": {
+        "upper": 0.914,
+        "middle": 0.88,
+        "lower": 0.847,
+        "position": "下轨附近"
+      },
+      "ma_trend": {
+        "ma5": 0.862,
+        "ma20": 0.88,
+        "ma60": 0.908,
+        "trend": "弱势",
+        "above_ma60": false
+      },
+      "last_close": 0.852,
+      "pct_20d": -5.65,
+      "pct_60d": -16.55
+    },
+    "159856": {
+      "symbol": "159856",
+      "name": "159856",
+      "date": "2026-12-30",
+      "price": 0.495,
+      "today_pct": null,
+      "updated_at": "2026-12-30 07:43:10",
+      "realtime": null,
+      "macd": {
+        "dif": -0.0024,
+        "dea": -0.0033,
+        "macd": 0.0018,
+        "signal": "多头"
+      },
+      "rsi": {
+        "rsi": 44.59,
+        "status": "中性"
+      },
+      "bollinger": {
+        "upper": 0.509,
+        "middle": 0.498,
+        "lower": 0.486,
+        "position": "下轨附近"
+      },
+      "ma_trend": {
+        "ma5": 0.499,
+        "ma20": 0.498,
+        "ma60": 0.513,
+        "trend": "震荡",
+        "above_ma60": false
+      },
+      "last_close": 0.495,
+      "pct_20d": -0.4,
+      "pct_60d": -6.43
+    },
+    "159995": {
+      "symbol": "159995",
+      "name": "159995",
+      "date": "2026-12-30",
+      "price": 0.784,
+      "today_pct": null,
+      "updated_at": "2026-12-30 07:43:17",
+      "realtime": null,
+      "macd": {
+        "dif": -0.0235,
+        "dea": -0.0133,
+        "macd": -0.0204,
+        "signal": "空头"
+      },
+      "rsi": {
+        "rsi": 16.4,
+        "status": "超卖"
+      },
+      "bollinger": {
+        "upper": 0.948,
+        "middle": 0.855,
+        "lower": 0.762,
+        "position": "中轨附近"
+      },
+      "ma_trend": {
+        "ma5": 0.789,
+        "ma20": 0.855,
+        "ma60": 0.863,
+        "trend": "弱势",
+        "above_ma60": false
+      },
+      "last_close": 0.784,
+      "pct_20d": -14.5,
+      "pct_60d": -21.99
+    },
+    "159780": {
+      "symbol": "159780",
+      "name": "159780",
+      "date": "2026-12-30",
+      "price": 0.678,
+      "today_pct": null,
+      "updated_at": "2026-12-30 07:43:28",
+      "realtime": null,
+      "macd": {
+        "dif": -0.022,
+        "dea": -0.0164,
+        "macd": -0.0112,
+        "signal": "空头"
+      },
+      "rsi": {
+        "rsi": 17.09,
+        "status": "超卖"
+      },
+      "bollinger": {
+        "upper": 0.793,
+        "middle": 0.728,
+        "lower": 0.663,
+        "position": "中轨附近"
+      },
+      "ma_trend": {
+        "ma5": 0.682,
+        "ma20": 0.728,
+        "ma60": 0.763,
+        "trend": "弱势",
+        "above_ma60": false
+      },
+      "last_close": 0.678,
+      "pct_20d": -13.41,
+      "pct_60d": -28.25
+    },
+    "159783": {
+      "symbol": "159783",
+      "name": "159783",
+      "date": "2026-12-30",
+      "price": 0.68,
+      "today_pct": null,
+      "updated_at": "2026-12-30 07:43:35",
+      "realtime": null,
+      "macd": {
+        "dif": -0.0224,
+        "dea": -0.0168,
+        "macd": -0.0112,
+        "signal": "空头"
+      },
+      "rsi": {
+        "rsi": 18.55,
+        "status": "超卖"
+      },
+      "bollinger": {
+        "upper": 0.797,
+        "middle": 0.731,
+        "lower": 0.665,
+        "position": "中轨附近"
+      },
+      "ma_trend": {
+        "ma5": 0.685,
+        "ma20": 0.731,
+        "ma60": 0.767,
+        "trend": "弱势",
+        "above_ma60": false
+      },
+      "last_close": 0.68,
+      "pct_20d": -13.71,
+      "pct_60d": -28.35
+    },
+    "159740": {
+      "symbol": "159740",
+      "name": "159740",
+      "date": "2026-12-30",
+      "price": 0.432,
+      "today_pct": null,
+      "updated_at": "2026-12-30 07:43:42",
+      "realtime": null,
+      "macd": {
+        "dif": -0.0048,
+        "dea": -0.0057,
+        "macd": 0.0017,
+        "signal": "多头"
+      },
+      "rsi": {
+        "rsi": 45.83,
+        "status": "中性"
+      },
+      "bollinger": {
+        "upper": 0.45,
+        "middle": 0.437,
+        "lower": 0.424,
+        "position": "下轨附近"
+      },
+      "ma_trend": {
+        "ma5": 0.437,
+        "ma20": 0.437,
+        "ma60": 0.462,
+        "trend": "弱势",
+        "above_ma60": false
+      },
+      "last_close": 0.432,
+      "pct_20d": -0.23,
+      "pct_60d": -14.62
+    },
+    "159941": {
+      "symbol": "159941",
+      "name": "159941",
+      "date": "2026-12-30",
+      "price": 1.641,
+      "today_pct": null,
+      "updated_at": "2026-12-30 07:43:51",
+      "realtime": null,
+      "macd": {
+        "dif": 0.0167,
+        "dea": 0.006,
+        "macd": 0.0215,
+        "signal": "多头"
+      },
+      "rsi": {
+        "rsi": 64.33,
+        "status": "中性"
+      },
+      "bollinger": {
+        "upper": 1.691,
+        "middle": 1.593,
+        "lower": 1.495,
+        "position": "中轨附近"
+      },
+      "ma_trend": {
+        "ma5": 1.654,
+        "ma20": 1.593,
+        "ma60": 1.627,
+        "trend": "震荡",
+        "above_ma60": true
+      },
+      "last_close": 1.641,
+      "pct_20d": 2.31,
+      "pct_60d": -6.01
+    },
+    "159996": {
+      "symbol": "159996",
+      "name": "159996",
+      "date": "2026-12-30",
+      "price": 1.372,
+      "today_pct": null,
+      "updated_at": "2026-12-30 07:44:07",
+      "realtime": null,
+      "macd": {
+        "dif": -0.0005,
+        "dea": 0.007,
+        "macd": -0.0152,
+        "signal": "空头"
+      },
+      "rsi": {
+        "rsi": 33.56,
+        "status": "中性"
+      },
+      "bollinger": {
+        "upper": 1.455,
+        "middle": 1.414,
+        "lower": 1.374,
+        "position": "下轨附近"
+      },
+      "ma_trend": {
+        "ma5": 1.39,
+        "ma20": 1.414,
+        "ma60": 1.379,
+        "trend": "震荡",
+        "above_ma60": false
+      },
+      "last_close": 1.372,
+      "pct_20d": -1.86,
+      "pct_60d": -0.44
+    }
+  }
 }
